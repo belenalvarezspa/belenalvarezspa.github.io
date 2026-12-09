@@ -13,7 +13,7 @@ window.DEMO = {
   "claveDemo": "belen_alvarez_demo_reservas",
   "saludoPedido": "Hola Belén Alvarez, quiero reservar desde la web",
   "instagram": "https://www.instagram.com/belen.alvarezspa",
-  "facebook": "[MARCADOR: facebook]",
+  "facebook": null,
   "sectoresEjemplo": [],
   "modo": "reserva",
   "citas": {

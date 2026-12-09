@@ -24,7 +24,7 @@
 <meta property="og:image" content="assets/og.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <script type="application/ld+json">
-{"@context": "https://schema.org", "@type": "DaySpa", "name": "Belén Alvarez Centro Estético & Spa Quito", "telephone": "+593992561081", "address": {"@type": "PostalAddress", "streetAddress": "James Colnet N40-64 y Alonso de Torres", "addressLocality": "Quito", "addressRegion": "Pichincha", "addressCountry": "EC"}, "sameAs": ["https://www.instagram.com/belen.alvarezspa", "[MARCADOR: facebook]"]}
+{"@context": "https://schema.org", "@type": "DaySpa", "name": "Belén Alvarez Centro Estético & Spa Quito", "telephone": "+593992561081", "address": {"@type": "PostalAddress", "streetAddress": "James Colnet N40-64 y Alonso de Torres", "addressLocality": "Quito", "addressRegion": "Pichincha", "addressCountry": "EC"}, "sameAs": ["https://www.instagram.com/belen.alvarezspa"]}
 </script>
 <link rel="stylesheet" href="modulos/citas/citas.css">
 <style>
@@ -104,6 +104,148 @@
 .cierre .wrap { position: relative; }
 .cierre .acciones { justify-content: center; }
 .demo-links { display: flex; flex-wrap: wrap; gap: 8px 18px; justify-content: center; margin-top: 22px; font-size: 1.02rem; }
+
+/* ============ Estudio · portada editorial (NY creative studio) ============ */
+.es { position: relative; padding-block: clamp(70px, 10vw, 150px); }
+.es-wrap { width: min(1280px, 100% - 40px); margin-inline: auto; position: relative; z-index: 1; }
+.es-etq { font: 600 .74rem/1 var(--fx-font-txt); letter-spacing: .22em; text-transform: uppercase; opacity: .7; }
+.es h2 { font: 400 clamp(2.6rem, 6.6vw, 6rem)/.98 var(--fx-font-disp); letter-spacing: -.02em; }
+.es h2 em { font-style: italic; font-weight: 300; }
+.es-banda img.es-ph, .es-cierre img.es-ph { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.es-cierre h2 { font: 400 clamp(2.8rem, 7vw, 6rem)/.98 var(--fx-font-disp); letter-spacing: -.02em; }
+.es-cierre h2 em { font-style: italic; font-weight: 300; }
+.es-ph { background-size: cover; background-position: center; background-color: var(--fx-paper); }
+.es img.es-ph { display: block; width: 100%; height: 100%; object-fit: cover; }
+
+/* hero */
+.es-hero { overflow: clip; padding-block: clamp(36px, 6vw, 90px) clamp(60px, 8vw, 120px); background: radial-gradient(70% 60% at 85% 10%, #dfe9d3 0%, transparent 62%), var(--fx-bg); }
+.es-hero .es-wrap { display: grid; gap: clamp(30px, 5vw, 70px); grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); align-items: center; }
+.es-hero h1 { font: 400 clamp(3rem, 6.3vw, 6.4rem)/.94 var(--fx-font-disp); letter-spacing: -.03em; margin-top: 26px; }
+.es-hero h1 .l { display: block; white-space: nowrap; }
+.es-hero h1 em { font-style: italic; font-weight: 300; color: var(--fx-deep); }
+.es-lead { margin-top: 30px; max-width: 46ch; font: 300 clamp(1.05rem, 1.5vw, 1.3rem)/1.6 var(--fx-font-txt); }
+.es-hero .acciones { margin-top: 34px; }
+.es-confianza { margin-top: 38px; padding-top: 22px; border-top: 1px solid color-mix(in srgb, var(--fx-ink) 18%, transparent); font: 600 .78rem/1.6 var(--fx-font-txt); letter-spacing: .14em; text-transform: uppercase; opacity: .75; }
+.es-col { position: relative; }
+.es-arco { aspect-ratio: 4 / 5; border-radius: 999px 999px 36px 36px; overflow: hidden; width: min(100%, 560px); margin-left: auto; box-shadow: 0 40px 90px -30px rgba(0, 52, 38, .55); outline: 1px solid color-mix(in srgb, var(--fx-deep) 35%, transparent); outline-offset: 14px; }
+.es-circ { position: absolute; left: -4%; bottom: -5%; width: clamp(130px, 22vw, 230px); aspect-ratio: 1; border-radius: 50%; overflow: hidden; border: 8px solid var(--fx-bg); box-shadow: 0 24px 60px -18px rgba(0, 52, 38, .5); }
+.es-sello { position: absolute; right: -2%; top: 4%; width: clamp(96px, 13vw, 150px); aspect-ratio: 1; display: grid; background: var(--fx-bg); border-radius: 50%; box-shadow: 0 14px 40px -12px rgba(0, 52, 38, .45); place-items: center; }
+.es-sello svg { position: absolute; inset: 0; animation: es-gira 28s linear infinite; }
+.es-sello text { font: 600 9px var(--fx-font-txt); letter-spacing: 0; text-transform: uppercase; fill: var(--fx-deep); }
+.es-sello .nucleo { width: 46%; aspect-ratio: 1; background: var(--fx-deep); border-radius: 50%; display: grid; place-items: center; }
+.es-sello .nucleo img { width: 62%; filter: brightness(0) invert(1); }
+@keyframes es-gira { to { transform: rotate(360deg); } }
+@media (max-width: 880px) { .es-hero .es-wrap { grid-template-columns: 1fr; } .es-arco { margin-inline: auto; } .es-circ { left: 0; } }
+
+/* marquee */
+.es-marq { background: var(--fx-deep); color: var(--fx-bg); overflow: hidden; padding: 20px 0; border-radius: 0; }
+.es-marq .pista { display: flex; width: max-content; animation: es-corre 38s linear infinite; }
+.es-marq ul { display: flex; list-style: none; padding: 0; margin: 0; }
+.es-marq li { font: italic 300 clamp(1.5rem, 3vw, 2.4rem)/1 var(--fx-font-disp); padding: 0 26px; white-space: nowrap; display: flex; align-items: center; gap: 52px; }
+.es-marq li::after { content: "✦"; font: 400 .9rem var(--fx-font-txt); color: var(--fx-pop); }
+@keyframes es-corre { to { transform: translateX(-50%); } }
+
+/* afirmación */
+.es-afirma .es-wrap { display: grid; gap: 40px 70px; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); align-items: end; }
+.es-afirma p.grande { font: 300 clamp(1.8rem, 3.6vw, 3.1rem)/1.22 var(--fx-font-disp); letter-spacing: -.01em; }
+.es-afirma p.grande em { font-style: italic; color: var(--fx-deep); }
+.es-cifras { display: grid; gap: 22px; }
+.es-cifras div { display: flex; align-items: baseline; gap: 18px; padding-bottom: 18px; border-bottom: 1px solid color-mix(in srgb, var(--fx-ink) 18%, transparent); }
+.es-cifras b { font: 300 clamp(2.8rem, 5vw, 4.4rem)/1 var(--fx-font-disp); min-width: 1.5ch; color: var(--fx-deep); }
+.es-cifras span { font: 400 .98rem/1.35 var(--fx-font-txt); }
+@media (max-width: 880px) { .es-afirma .es-wrap { grid-template-columns: 1fr; } }
+
+/* tratamientos */
+.es-serv { background: var(--fx-paper); }
+.es-serv header { display: grid; gap: 22px 60px; grid-template-columns: minmax(0, 1fr) minmax(0, 36ch); align-items: end; margin-bottom: clamp(36px, 5vw, 70px); }
+.es-serv header p { font: 300 1.08rem/1.6 var(--fx-font-txt); }
+.es-grid { display: grid; gap: 22px; grid-template-columns: repeat(4, minmax(0, 1fr)); align-items: start; }
+.es-card { position: relative; display: block; text-decoration: none; color: var(--fx-bg); border-radius: 30px; overflow: hidden; aspect-ratio: 3 / 4.3; isolation: isolate; cursor: pointer; }
+.es-card:nth-child(2n) { margin-top: 44px; }
+.es-card .es-ph { position: absolute; inset: 0; z-index: -2; transition: transform .8s var(--fx-ease); }
+.es-card::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(0, 40, 30, .05) 30%, rgba(0, 40, 30, .82) 100%); }
+.es-card .t { position: absolute; inset: auto 0 0; padding: 26px 24px 24px; }
+.es-card .n { position: absolute; top: 20px; left: 22px; font: 300 italic 1.5rem var(--fx-font-disp); opacity: .9; }
+.es-card .e { font: 600 .68rem var(--fx-font-txt); letter-spacing: .22em; text-transform: uppercase; opacity: .85; }
+.es-card h3 { font: 400 clamp(1.5rem, 2.2vw, 2rem)/1.05 var(--fx-font-disp); margin: 8px 0 10px; text-transform: none; }
+.es-card p { font: 300 .93rem/1.5 var(--fx-font-txt); opacity: .92; }
+.es-card .go { display: inline-flex; margin-top: 14px; font: 600 .82rem var(--fx-font-txt); letter-spacing: .08em; border-bottom: 1px solid currentColor; padding-bottom: 3px; }
+@media (hover: hover) { .es-card:hover .es-ph { transform: scale(1.06); } }
+@media (max-width: 980px) { .es-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .es-card:nth-child(2n) { margin-top: 0; } .es-card:nth-child(even) { margin-top: 30px; } .es-serv header { grid-template-columns: 1fr; } }
+@media (max-width: 560px) { .es-grid { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px; margin-inline: -20px; padding-inline: 20px; scrollbar-width: none; } .es-grid::-webkit-scrollbar { display: none; } .es-card { flex: 0 0 78%; scroll-snap-align: center; } .es-card:nth-child(even) { margin-top: 0; } }
+
+/* banda */
+.es-banda { position: relative; min-height: min(78vh, 720px); display: grid; align-items: center; color: var(--fx-bg); overflow: clip; }
+.es-banda .es-ph { position: absolute; inset: 0; background-position: center; }
+.es-banda::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(90deg, rgba(0, 40, 30, .78) 0%, rgba(0, 40, 30, .25) 60%, rgba(0, 40, 30, .05) 100%); }
+.es-banda .es-wrap { z-index: 2; padding-block: 80px; }
+.es-banda blockquote { font: italic 300 clamp(2.6rem, 7vw, 6.4rem)/.98 var(--fx-font-disp); letter-spacing: -.02em; max-width: 14ch; }
+.es-banda blockquote b { font-weight: 400; font-style: normal; }
+.es-banda small { display: block; margin-top: 28px; font: 600 .74rem var(--fx-font-txt); letter-spacing: .22em; text-transform: uppercase; opacity: .85; }
+
+/* diagnóstico */
+.es-diag { background: var(--fx-bg); }
+.es-diag .es-wrap { display: grid; gap: clamp(30px, 5vw, 80px); grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); align-items: center; }
+.es-diag .foto { aspect-ratio: 4 / 5; border-radius: 999px 999px 32px 32px; overflow: hidden; margin-top: 34px; max-width: 380px; }
+@media (max-width: 880px) { .es-diag .es-wrap { grid-template-columns: 1fr; } .es-diag .foto { display: none; } }
+
+/* cómo reservas */
+.es-como { background: var(--fx-deep); color: var(--fx-bg); overflow: clip; }
+.es-como .es-wrap { display: grid; gap: 50px; }
+.es-pasos { display: grid; gap: 0; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid rgba(254, 249, 239, .28); }
+.es-pasos div { padding: 34px 30px 10px 0; }
+.es-pasos div + div { padding-left: 30px; border-left: 1px solid rgba(254, 249, 239, .28); }
+.es-pasos b { display: block; font: 300 italic clamp(3.4rem, 7vw, 6rem)/1 var(--fx-font-disp); color: var(--fx-pop); opacity: .9; }
+.es-pasos h3 { font: 400 1.7rem/1.1 var(--fx-font-disp); margin: 12px 0 8px; text-transform: none; }
+.es-pasos p { font: 300 1rem/1.55 var(--fx-font-txt); opacity: .88; max-width: 30ch; }
+@media (max-width: 800px) { .es-pasos { grid-template-columns: 1fr; } .es-pasos div, .es-pasos div + div { padding: 26px 0; border-left: 0; border-bottom: 1px solid rgba(254, 249, 239, .28); } }
+
+/* reserva */
+.es-reserva { background: var(--fx-bg); }
+.es-reserva header { margin-bottom: 8px; max-width: 60ch; }
+.es-reserva header p { margin-top: 18px; font: 300 1.1rem/1.6 var(--fx-font-txt); }
+
+/* belén */
+.es-belen { background: var(--fx-paper); }
+.es-belen .es-wrap { display: grid; gap: clamp(30px, 6vw, 100px); grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); align-items: center; }
+.es-belen .retrato { position: relative; aspect-ratio: 4 / 5; max-width: 470px; }
+.es-belen .retrato .es-ph { position: absolute; inset: 0; border-radius: 999px 999px 34px 34px; overflow: hidden; }
+.es-belen .retrato .nombre { position: absolute; left: 50%; bottom: -18px; transform: translateX(-50%); background: var(--fx-deep); color: var(--fx-bg); border-radius: 99px; padding: 14px 34px; font: italic 300 1.5rem var(--fx-font-disp); white-space: nowrap; }
+.es-belen p { margin-top: 26px; max-width: 50ch; font: 300 1.2rem/1.65 var(--fx-font-txt); }
+@media (max-width: 880px) { .es-belen .es-wrap { grid-template-columns: 1fr; } .es-belen .retrato { margin-inline: auto; margin-bottom: 20px; } }
+
+/* espacio */
+.es-esp header { margin-bottom: clamp(30px, 4vw, 54px); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 18px 50px; align-items: end; }
+.es-esp header p { max-width: 38ch; font: 300 1.05rem/1.6 var(--fx-font-txt); }
+.es-mos { display: grid; gap: 16px; grid-template-columns: repeat(12, minmax(0, 1fr)); }
+.es-mos figure { margin: 0; border-radius: 26px; overflow: hidden; aspect-ratio: 4 / 5; }
+.es-mos figure { grid-column: span 3; } .es-mos figure:nth-child(2n) { margin-top: 46px; }
+.es-mos img { width: 100%; height: 100%; object-fit: cover; transition: transform .9s var(--fx-ease); }
+@media (hover: hover) { .es-mos figure:hover img { transform: scale(1.05); } }
+@media (max-width: 700px) { .es-mos { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 12px; margin-inline: -20px; padding-inline: 20px; scrollbar-width: none; } .es-mos::-webkit-scrollbar { display: none; } .es-mos figure, .es-mos figure:nth-child(n) { flex: 0 0 76%; margin-top: 0; scroll-snap-align: center; } }
+
+/* dónde */
+.es-donde { background: var(--fx-pop); }
+.es-donde .es-wrap { display: grid; gap: 40px 90px; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); align-items: center; }
+.es-donde .dato { display: flex; gap: 16px; align-items: center; margin-top: 20px; font: 400 1.15rem/1.4 var(--fx-font-txt); }
+.es-donde .ico { width: 50px; height: 50px; border-color: var(--fx-deep); color: var(--fx-deep); }
+.es-donde .caja-wa { background: var(--fx-deep); color: var(--fx-bg); border-radius: 34px; padding: clamp(28px, 4vw, 48px); }
+.es-donde .caja-wa .num { font: 300 clamp(2.4rem, 5vw, 3.6rem)/1 var(--fx-font-disp); margin: 14px 0 22px; }
+.es-donde .caja-wa p { font: 300 1.05rem/1.55 var(--fx-font-txt); opacity: .9; }
+@media (max-width: 880px) { .es-donde .es-wrap { grid-template-columns: 1fr; } }
+
+/* cierre */
+.es-cierre { position: relative; min-height: min(86vh, 760px); display: grid; align-items: center; text-align: center; color: var(--fx-bg); overflow: clip; }
+.es-cierre .es-ph { position: absolute; inset: 0; background-position: center 30%; }
+.es-cierre::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(180deg, rgba(0, 40, 30, .55), rgba(0, 40, 30, .82)); }
+.es-cierre .es-wrap { z-index: 2; }
+.es-cierre h2 { max-width: 12ch; margin-inline: auto; }
+.es-cierre .acciones { justify-content: center; }
+.es-cierre .btn { background: var(--fx-pop); color: var(--fx-deep); }
+.es-cierre .btn-linea { background: transparent; color: var(--fx-bg); box-shadow: inset 0 0 0 1.5px var(--fx-pop); }
+.es-cierre .mis { margin-top: 26px; font: 400 1rem var(--fx-font-txt); }
+.es-cierre .mis a { color: inherit; }
+@media (prefers-reduced-motion: reduce) { .es-sello svg, .es-marq .pista { animation: none; } .es-card .es-ph, .es-mos img { transition: none; } }
 </style>
 </head>
 <body data-pagina="Landing con citas (Pro)" data-secciones='["Inicio", "Tu tratamiento ideal", "Cómo reservas", "Reserva tu cita", "Galería", "Qué cambia", "Dónde estamos", "Cierre"]'>
@@ -136,7 +278,6 @@
 
 <div class="barra"><div class="wrap">
   <div class="datos">
-    <span class="ocultable"><svg><use href="#i-reloj"/></svg> <span class="pend">[MARCADOR: horario]</span></span>
     <span><svg><use href="#i-pin"/></svg>Quito · James Colnet y Alonso de Torres</span>
     <span class="ocultable"><svg><use href="#i-tel"/></svg>0992561081</span>
   </div>
@@ -145,94 +286,100 @@
 
 <header class="cabecera"><div class="wrap">
   <a class="marca" href="#inicio"><img src="assets/logo.webp" alt="" width="52" height="52"><span><b>Belén Alvarez</b><small>Centro estético &amp; spa</small></span></a>
-  <nav aria-label="Principal"><a href="#diagnostico">Tu tratamiento ideal</a><a href="#reservar">Servicios</a><a href="#como">Cómo reservas</a><a href="#donde">Dónde</a><a href="mis-citas.html">Mis citas</a></nav>
+  <nav aria-label="Principal"><a href="#tratamientos">Tratamientos</a><a href="#diagnostico">Tu tratamiento ideal</a><a href="#reservar">Reservar</a><a href="#belen">Belén</a><a href="#donde">Dónde</a><a href="mis-citas.html">Mis citas</a></nav>
 </div></header>
 
 <main>
-<section class="hero oscuro" id="inicio"><div class="wrap">
+<section class="es es-hero" id="inicio"><div class="es-wrap">
   <div>
-    <h1><span class="fino fx-entra fx-d1">Tu momento de</span><span class="grueso fx-golpe">autocuidado</span></h1>
-    <p class="lead fx-entra fx-d3">Centro especializado en tratamientos faciales y corporales. Más de 9 años cuidando la piel de nuestros clientes, en Loja desde 2015 y en Quito desde 2020.</p>
-    <div class="acciones fx-entra fx-d4">
-      <a class="btn" href="#diagnostico">Tu tratamiento ideal</a>
-      <a class="btn btn-linea" href="#reservar">Reservar cita</a>
-    </div>
+    <div class="es-etq fx-entra fx-d1">Centro estético &amp; spa · Quito</div>
+    <h1 class="fx-entra fx-d2"><span class="l">Tu momento de</span><span class="l"><em>autocuidado</em></span></h1>
+    <p class="es-lead fx-entra fx-d3">Tratamientos faciales y corporales en un espacio pensado para que te detengas, respires y cuides tu piel. Más de 9 años cuidándola, en Loja desde 2015 y en Quito desde 2020.</p>
+    <div class="acciones fx-entra fx-d4"><a class="btn" href="#reservar">Reservar mi cita</a><a class="btn btn-linea" href="#diagnostico">Descubre tu tratamiento</a></div>
+    <div class="es-confianza fx-entra fx-d5">Más de 9 años · Loja desde 2015 · Quito desde 2020</div>
   </div>
-  <div class="hero-media fx-entra fx-d2">
-    <div class="hero-foto"><img src="assets/marcador.svg" alt="[MARCADOR: foto de cabina o tratamiento]" width="572" height="553" fetchpriority="high"></div>
+  <div class="es-col fx-entra fx-d2">
+    <div class="es-arco"><img class="es-ph" src="assets/cabina-1.jpg" alt="Cabina de tratamiento de Belén Alvarez con lámparas de papel y techo de madera" width="960" height="1280" fetchpriority="high"></div>
+    <div class="es-circ"><img class="es-ph" src="assets/vela-tarjeta.jpg" alt="Tarjeta de Belén Alvarez Centro Estético &amp; Spa junto a una vela" width="400" height="400" loading="lazy"></div>
+    <div class="es-sello" aria-hidden="true"><svg viewBox="0 0 120 120"><defs><path id="circ" d="M60,60 m-47,0 a47,47 0 1,1 94,0 a47,47 0 1,1 -94,0"/></defs><text><textPath href="#circ" textLength="286" lengthAdjust="spacing">Belén Alvarez · Centro estético &amp; spa · Quito · </textPath></text></svg><span class="nucleo"><img src="assets/logo.webp" alt=""></span></div>
+  </div>
+</div></section>
+
+<div class="es-marq" aria-hidden="true"><div class="pista">
+  <ul><li>Limpiezas faciales</li><li>Reducción de medidas</li><li>Tratamiento de fibrosis</li><li>Masajes</li><li>Depilación definitiva</li><li>Belén Alvarez · Quito</li></ul>
+  <ul><li>Limpiezas faciales</li><li>Reducción de medidas</li><li>Tratamiento de fibrosis</li><li>Masajes</li><li>Depilación definitiva</li><li>Belén Alvarez · Quito</li></ul>
+</div></div>
+
+<section class="es es-afirma"><div class="es-wrap">
+  <p class="grande" data-reveal>Un centro especializado en tratamientos <em>faciales y corporales</em>, con más de 9 años cuidando la piel de nuestros clientes.</p>
+  <div class="es-cifras" data-stagger><div><b>9+</b><span>años cuidando la piel</span></div><div><b>2</b><span>ciudades: Loja y Quito</span></div><div><b>5</b><span>tratamientos para elegir</span></div></div>
+</div></section>
+
+<section class="es es-serv" id="tratamientos"><div class="es-wrap">
+  <header data-reveal><h2><em>Nuestros</em> tratamientos</h2><p>Cada tratamiento se define según lo que tu piel y tu cuerpo necesitan hoy. Elige uno y reserva tu hora.</p></header>
+  <div class="es-grid" data-stagger>
+    <a class="es-card" href="#reservar" data-serv="Limpiezas faciales"><img class="es-ph" src="assets/ia-rostro.jpg" alt="Gota de serum cayendo de un gotero sobre una hoja verde" width="896" height="1120" loading="lazy"><span class="n">01</span><div class="t"><div class="e">Rostro</div><h3>Limpiezas faciales</h3><p>Para cuidar tu piel según lo que necesita hoy.</p><span class="go">Reservar →</span></div></a>
+    <a class="es-card" href="#reservar" data-serv="Reducción de medidas"><img class="es-ph" src="assets/cabina-equipos.jpg" alt="Cabina con camillas y equipos de aparatología corporal" width="896" height="1120" loading="lazy"><span class="n">02</span><div class="t"><div class="e">Cuerpo</div><h3>Reducción de medidas y fibrosis</h3><p>Tratamientos corporales con aparatología.</p><span class="go">Reservar →</span></div></a>
+    <a class="es-card" href="#reservar" data-serv="Masajes"><img class="es-ph" src="assets/ia-masajes.jpg" alt="Piedras de masaje sobre una toalla junto a una vela" width="896" height="1120" loading="lazy"><span class="n">03</span><div class="t"><div class="e">Relax</div><h3>Masajes</h3><p>Un momento para soltar la tensión y descansar.</p><span class="go">Reservar →</span></div></a>
+    <a class="es-card" href="#reservar" data-serv="Depilación definitiva"><img class="es-ph" src="assets/ia-piel.jpg" alt="Tela de satén crema con un pétalo de orquídea" width="896" height="1120" loading="lazy"><span class="n">04</span><div class="t"><div class="e">Piel suave</div><h3>Depilación definitiva</h3><p>Sesiones por zona, con valoración previa.</p><span class="go">Reservar →</span></div></a>
     
   </div>
 </div></section>
 
+<section class="es-banda" aria-label="Cuidamos de ti, &lt;b&gt;de pies a cabeza&lt;/b&gt;"><img class="es-ph" src="assets/ia-banda.jpg" alt="" width="2000" height="857" loading="lazy">
+  <div class="es-wrap"><blockquote data-reveal>Cuidamos de ti, <b>de pies a cabeza</b></blockquote><small>Belén Alvarez · Centro estético &amp; spa</small></div></section>
 
-
-<section class="sec papel diag" id="diagnostico"><div class="wrap">
+<section class="es es-diag" id="diagnostico"><div class="es-wrap">
   <div data-reveal>
-    <h2 class="doble"><span>Encuentra:</span>Tu tratamiento ideal</h2>
-    <p class="intro">Cuéntanos qué quieres cuidar y te sugerimos por dónde empezar. En tu cita lo confirmamos contigo.</p>
+    <div class="es-etq">Tres preguntas, una sugerencia</div>
+    <h2 style="margin-top:20px"><em>Encuentra:</em> Tu tratamiento ideal</h2>
+    <p class="intro" style="margin-top:22px;font-weight:300">Cuéntanos qué quieres cuidar y te sugerimos por dónde empezar. En tu cita lo confirmamos contigo.</p>
+    <div class="foto"><img class="es-ph" src="assets/ia-cuerpo.jpg" alt="Cuenco con aceite tibio, sales y eucalipto sobre lino" width="896" height="1120" loading="lazy"></div>
   </div>
   <div class="caja" id="caja-diag" aria-live="polite"></div>
 </div></section>
 
-<section class="sec oscuro" id="como"><div class="wrap">
-  <h2 class="doble" data-reveal><span>Reservar es</span>así de simple</h2>
-  <div class="pasos" data-stagger>
-    <div class="paso"><span class="ico"><svg><use href="#i-lista"/></svg></span><div><b>1</b><h3>Elige tu tratamiento</h3><p>Toca el que quieres en la lista de tratamientos.</p></div></div>
-    <div class="paso"><span class="ico"><svg><use href="#i-reloj"/></svg></span><div><b>2</b><h3>Escoge día y hora</h3><p>Solo ves horarios libres: lo que eliges está disponible.</p></div></div>
-    <div class="paso"><span class="ico"><svg><use href="#i-chat"/></svg></span><div><b>3</b><h3>Confirmamos por WhatsApp</h3><p>Te escribimos para confirmar y te enviamos tu código para ver o cancelar tu cita.</p></div></div>
-    
-  </div>
+<section class="es es-como" id="como"><div class="es-wrap">
+  <h2 data-reveal><em>Reservar es</em> así de simple</h2>
+  <div class="es-pasos" data-stagger><div><b>01</b><h3>Elige tu tratamiento</h3><p>Toca el que quieres en la lista de tratamientos.</p></div><div><b>02</b><h3>Escoge día y hora</h3><p>Solo ves horarios libres: lo que eliges está disponible.</p></div><div><b>03</b><h3>Confirmamos por WhatsApp</h3><p>Te escribimos para confirmar y te enviamos tu código para ver o cancelar tu cita.</p></div></div>
 </div></section>
 
-<section class="sec" id="reservar"><div class="wrap">
-  <h2 class="doble" data-reveal><span>Reserva tu</span>cita</h2>
-  <p class="intro" data-reveal>Elige tu tratamiento, el día y una hora libre. Te confirmamos por WhatsApp.</p>
+<section class="es es-reserva" id="reservar"><div class="es-wrap">
+  <header data-reveal><h2><em>Reserva</em> tu cita</h2><p>Elige tu tratamiento, el día y una hora libre. Te confirmamos por WhatsApp.</p></header>
   <div id="reserva"></div>
 </div></section>
 
-<section class="sec oscuro" id="galeria"><div class="wrap">
-  <h2 class="doble" data-reveal><span>Dentro del</span>centro</h2>
-  <div class="galeria" data-stagger>
-    <figure class="fx-zoom"><img src="assets/marcador.svg" alt="[MARCADOR: foto cabina]" width="458" height="464" loading="lazy"></figure>
-    <figure class="fx-zoom"><img src="assets/marcador.svg" alt="[MARCADOR: foto tratamiento]" width="571" height="453" loading="lazy"></figure>
-    <figure class="fx-zoom"><img src="assets/marcador.svg" alt="[MARCADOR: foto equipo]" width="563" height="694" loading="lazy"></figure>
-    
-  </div>
+<section class="es es-belen" id="belen"><div class="es-wrap">
+  <div class="retrato" data-reveal><img class="es-ph" style="position:absolute;inset:0;border-radius:999px 999px 34px 34px" src="assets/belen.jpg" alt="Belén Alvarez sentada en la sala del centro, sonriendo" width="960" height="1280" loading="lazy"><span class="nombre">Belén Alvarez</span></div>
+  <div data-reveal><div class="es-etq">Detrás del centro</div><h2 style="margin-top:20px">Cuidar tu piel es <em>un trabajo cercano</em></h2><p>Empezamos en Loja en 2015 y desde 2020 estamos en Quito. Más de 9 años acompañando a nuestros clientes, con un trato cercano y una valoración antes de cada tratamiento para que elijas lo que de verdad necesitas.</p>
+  <div class="acciones"><a class="btn" href="#reservar">Reservar mi cita</a></div></div>
 </div></section>
 
+<section class="es es-esp" id="espacio"><div class="es-wrap">
+  <header data-reveal><h2><em>Nuestro</em> espacio</h2><p>Un lugar tranquilo y cálido, en el que puedes desconectar mientras te cuidamos.</p></header>
+  <div class="es-mos" data-stagger><figure><img src="assets/sala.jpg" alt="Sala de espera con chimenea, plantas y flores" width="960" height="1280" loading="lazy"></figure><figure><img src="assets/cabina-equipos.jpg" alt="Cabina con equipos de tratamiento" width="960" height="1280" loading="lazy"></figure><figure><img src="assets/cabina-1.jpg" alt="Cabina con lámparas de papel" width="960" height="1280" loading="lazy"></figure><figure><img src="assets/vela-tarjeta.jpg" alt="Detalle del centro con la tarjeta de Belén Alvarez" width="960" height="1280" loading="lazy"></figure></div>
+</div></section>
 
-
-<section class="sec arena" id="donde"><div class="wrap donde">
+<section class="es es-donde" id="donde"><div class="es-wrap">
   <div data-reveal>
-    <h2 class="doble"><span>Visítanos en</span>Quito</h2>
+    <h2><em>Visítanos en</em> Quito</h2>
     <div class="dato"><span class="ico"><svg><use href="#i-pin"/></svg></span><span>James Colnet N40-64 y Alonso de Torres, Quito</span></div>
-    <div class="dato"><span class="ico"><svg><use href="#i-reloj"/></svg></span><span> <span class="pend">[MARCADOR: horario]</span></span></div>
-    <div class="acciones">
-      <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Belén Alvarez Centro Estético &amp; Spa James Colnet N40-64 Quito" target="_blank" rel="noopener">Cómo llegar</a>
-      <a class="btn btn-linea" id="ig" target="_blank" rel="noopener">Instagram</a>
-    </div>
+    <div class="dato"><span class="ico"><svg><use href="#i-agenda"/></svg></span><span>Reserva tu cita en línea cuando quieras</span></div>
+    <div class="acciones"><a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Belén Alvarez Centro Estético &amp; Spa James Colnet N40-64 Quito" target="_blank" rel="noopener">Cómo llegar</a><a class="btn btn-linea" id="ig" target="_blank" rel="noopener">Instagram</a></div>
   </div>
-  <div class="oscuro" style="border-radius:20px;padding:clamp(22px,3vw,32px);box-shadow:8px 8px 0 var(--fx-deep);border:3px solid var(--fx-deep)" data-reveal>
-    <h3 style="font:900 2rem/.95 var(--fx-font-disp);text-transform:uppercase">Escríbenos por WhatsApp</h3>
-    <p style="font:900 clamp(2.4rem,7vw,3.4rem)/1 var(--fx-font-disp);color:var(--fx-pop);margin:10px 0 6px">0992561081</p>
-    <div class="dato"><span class="ico" style="color:var(--fx-pop)"><svg><use href="#i-agenda"/></svg></span><span>Tu cita ya viene con tratamiento, día y hora</span></div>
-    <div class="dato"><span class="ico" style="color:var(--fx-pop)"><svg><use href="#i-chat"/></svg></span><span>Confirmamos tu cita por el mismo chat </span></div>
-    <div class="acciones"><a class="btn" data-wa="Hola, quiero reservar una cita">Escribir por WhatsApp</a></div>
-  </div>
+  <div class="caja-wa" data-reveal><div class="es-etq">Escríbenos por WhatsApp</div><div class="num">0992561081</div><p>Cuéntanos qué te interesa y te ayudamos a elegir tu tratamiento y tu horario.</p><div class="acciones"><a class="btn" data-wa="Hola, quiero reservar una cita" style="background:var(--fx-pop);color:var(--fx-deep)">Escribir por WhatsApp</a></div></div>
 </div></section>
 
-<section class="sec oscuro cierre"><div class="wrap">
-  <h2 class="doble" data-reveal><span>Tu momento de</span>consentirte es ahora</h2>
+<section class="es-cierre"><img class="es-ph" src="assets/ia-vela.jpg" alt="" width="896" height="1120" loading="lazy">
+  <div class="es-wrap"><div class="es-etq" style="margin-bottom:26px">Belén Alvarez · Centro estético &amp; spa</div><h2 data-reveal>Tu momento <em>empieza aquí</em></h2>
   <div class="acciones"><a class="btn" href="#reservar">Reservar mi cita</a><a class="btn btn-linea" data-wa="Hola, quiero información sobre sus tratamientos">Escribir por WhatsApp</a></div>
-  
-  <div class="demo-links"><a href="mis-citas.html">Mis citas</a></div>
-</div></section>
+  <p class="mis"><a href="mis-citas.html">¿Ya tienes una cita? Revísala o cancélala en «Mis citas»</a></p></div></section>
 </main>
 
 <footer><div class="wrap">
   <img src="assets/logo.webp" alt="Belén Alvarez Centro Estético &amp; Spa" width="64" height="64" loading="lazy">
   <div>Belén Alvarez Centro Estético &amp; Spa Quito · James Colnet N40-64 y Alonso de Torres · 0992561081<br>
-  <a href="personal.html" rel="nofollow">Equipo</a> · <a id="ig2" target="_blank" rel="noopener">Instagram</a> · <a id="fb" target="_blank" rel="noopener">Facebook</a></div>
+  <a href="personal.html" rel="nofollow">Equipo</a> · <a id="ig2" target="_blank" rel="noopener">Instagram</a></div>
 </div></footer>
 
 <a class="wa-flot" data-wa="Hola, quiero reservar una cita" aria-label="Escribir a Belén Alvarez Centro Estético &amp; Spa por WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg></a>
@@ -253,6 +400,7 @@ document.querySelectorAll('[data-wa]').forEach(a => { a.href = wa(DEMO.waCliente
 ['ig', 'ig2'].forEach(i => document.getElementById(i).href = DEMO.instagram);
 { const fb = document.getElementById('fb'); if (fb) fb.href = DEMO.facebook; }
 Reserva.iniciar('#reserva', { wa: DEMO.waCliente });
+document.querySelectorAll('[data-serv]').forEach(a => a.addEventListener('click', e => { if (window.Reserva && Reserva.elegirPorNombre(a.dataset.serv)) e.preventDefault(); }));
 
 /* Diagnóstico: recomienda solo productos reales de la carta. Preguntas y reglas vienen de cliente.json → diag */
 const DIAG = {"titulo": "Tu tratamiento ideal", "sub": "Tres preguntas, una sugerencia", "fino": "Encuentra:", "intro": "Cuéntanos qué quieres cuidar y te sugerimos por dónde empezar. En tu cita lo confirmamos contigo.", "hoy": "Te sugerimos empezar por", "preguntas": [{"clave": "zona", "texto": "¿Qué quieres cuidar?", "opciones": [{"valor": "rostro", "texto": "Mi rostro"}, {"valor": "cuerpo", "texto": "Mi cuerpo"}, {"valor": "vello", "texto": "Quitar el vello", "detalle": "Depilación"}, {"valor": "descanso", "texto": "Descansar y relajarme"}]}, {"clave": "foco", "texto": "Si es el cuerpo, ¿qué te interesa más?", "opciones": [{"valor": "medidas", "texto": "Reducir medidas"}, {"valor": "fibrosis", "texto": "Piel con fibrosis"}, {"valor": "otro", "texto": "Otra cosa / no aplica"}]}, {"clave": "primera", "texto": "¿Es tu primera visita?", "opciones": [{"valor": "si", "texto": "Sí, es mi primera vez"}, {"valor": "no", "texto": "Ya nos conozco"}]}], "reglas": [{"si": {"zona": "rostro"}, "id": "limpiezas"}, {"si": {"zona": "vello"}, "id": "depilacion"}, {"si": {"zona": "descanso"}, "id": "masajes"}, {"si": {"zona": "cuerpo", "foco": "medidas"}, "id": "medidas"}, {"si": {"zona": "cuerpo", "foco": "fibrosis"}, "id": "fibrosis"}, {"si": {"zona": "cuerpo"}, "id": "masajes"}], "defecto": "limpiezas", "compartir": {"clave": "primera", "valor": "si", "id": "limpiezas", "texto": "Si es tu primera visita, pregunta también por"}};

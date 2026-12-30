@@ -1,0 +1,143 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<title>Manual · Belén Alvarez Centro Estético & Spa</title><meta name="description" content="Cómo usar tu página y tu panel, paso a paso.">
+<meta name="theme-color" content="#004935"><link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,300&display=swap">
+<style>
+:root{--bg:#FEF9EF;--paper:#F5EEE1;--deep:#004935;--pop:#EAE0BE;--ink:#12211B;--mint:#A9CDB4;--sage:#5E9A7F;--serif:"Newsreader",serif;--sans:"Inter",sans-serif}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font:300 1.06rem/1.65 var(--sans);color:var(--ink);background:var(--bg);overflow-x:clip}
+img{max-width:100%;display:block}a{color:var(--deep)}
+.w{width:min(1040px,100% - 36px);margin-inline:auto}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.05;letter-spacing:-.015em}h1 em,h2 em,h3 em{font-style:italic;font-weight:300}
+h1{font-size:clamp(2.8rem,8vw,5.6rem)}h2{font-size:clamp(2.1rem,5vw,3.4rem)}h3{font-size:1.6rem}
+.etq{font:600 .72rem/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;opacity:.7}
+b,strong{font-weight:600}
+/* barra */
+.top{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid #12211b26}
+.top .w{display:flex;align-items:center;gap:14px;min-height:64px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);flex-shrink:0}.marca img{width:38px;height:38px;border-radius:50%}.marca b{font:400 1.25rem var(--serif)}
+.top nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin-left:auto}.top nav::-webkit-scrollbar{display:none}
+.top nav a{flex:0 0 auto;text-decoration:none;color:var(--ink);font:600 .85rem var(--sans);padding:10px 13px;border-radius:99px;white-space:nowrap}.top nav a:hover{background:var(--paper)}
+/* portada */
+.hero{padding:clamp(48px,8vw,110px) 0 clamp(44px,6vw,80px);background:radial-gradient(90% 70% at 10% 8%,#f1ead0,transparent 60%),radial-gradient(90% 80% at 95% 40%,var(--mint),transparent 62%),linear-gradient(160deg,#e7ecd5,#b9d2bd)}
+.hero p{margin-top:22px;max-width:52ch;font-size:1.2rem}
+.hero .acc{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 26px;border-radius:99px;background:var(--deep);color:var(--bg);text-decoration:none;font:600 1rem var(--sans)}.btn.l{background:transparent;color:var(--deep);box-shadow:inset 0 0 0 1.5px var(--deep)}
+/* secciones */
+.s{padding:clamp(54px,8vw,100px) 0}.s.p{background:var(--paper)}.s.o{background:var(--deep);color:var(--bg)}
+.s>.w>.etq{margin-bottom:16px}.s h2{margin-bottom:18px}.lead{max-width:60ch;font-size:1.12rem}
+.card{background:var(--paper);border:1px solid #12211b24;border-radius:24px;padding:clamp(18px,3vw,30px)}.s.p .card{background:var(--bg)}.s.o .card{background:#fef9ef14;border-color:#fef9ef3d}
+.g2{display:grid;gap:clamp(20px,4vw,48px);grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}.g3{display:grid;gap:18px;grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:820px){.g2,.g3{grid-template-columns:minmax(0,1fr)}}
+.pasos span,.lead,p{overflow-wrap:anywhere}
+.shot{border-radius:18px;overflow:hidden;border:1px solid #12211b26;box-shadow:0 24px 50px -28px #003426a6;background:#fff}.shot img{width:100%;height:auto}
+.cap{font:400 .86rem/1.4 var(--sans);opacity:.75;margin-top:8px}
+.pasos{list-style:none;padding:0;counter-reset:p;display:grid;gap:14px}.pasos li{display:flex;gap:14px;align-items:flex-start;counter-increment:p}
+.pasos li::before{content:counter(p);flex:0 0 34px;height:34px;border-radius:50%;background:var(--deep);color:var(--bg);display:grid;place-items:center;font:600 .95rem var(--sans);margin-top:1px}.s.o .pasos li::before{background:var(--pop);color:var(--deep)}
+ul.v{padding-left:20px;display:grid;gap:8px}
+table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:13px 10px;border-bottom:1px solid #12211b2e;vertical-align:top;font-size:1rem}th{font:600 .72rem var(--sans);letter-spacing:.14em;text-transform:uppercase;opacity:.7}td:first-child{font-weight:600;white-space:nowrap;padding-right:18px}.s.o td,.s.o th{border-color:#fef9ef40}
+@media(max-width:560px){td:first-child{white-space:normal}}
+/* enlaces */
+.enl{display:grid;gap:16px}.enl .card{display:flex;gap:22px;align-items:center}.enl img{width:112px;height:112px;border-radius:14px;flex-shrink:0}
+.enl .u{font:600 1.05rem/1.3 var(--sans);word-break:break-all}
+@media(max-width:560px){.enl .card{flex-direction:column;align-items:flex-start}}
+.aviso{background:var(--pop);border-radius:20px;padding:18px 22px;margin-top:22px}
+.primero{display:grid;gap:12px;margin-top:26px}.primero label{display:flex;gap:14px;align-items:flex-start;background:#fef9efb8;border-radius:18px;padding:16px 18px;cursor:pointer}.primero input{width:22px;height:22px;accent-color:var(--deep);margin-top:2px;flex-shrink:0}
+details{background:var(--bg);border:1px solid #12211b24;border-radius:18px;padding:0 20px}.s.p details{background:var(--bg)}details+details{margin-top:12px}
+summary{cursor:pointer;list-style:none;font:600 1.02rem/1.4 var(--sans);padding:18px 0;display:flex;justify-content:space-between;gap:14px}summary::-webkit-details-marker{display:none}summary::after{content:"+";font-size:1.4rem;line-height:1}details[open] summary::after{content:"–"}
+details p{padding-bottom:18px}
+footer{background:var(--deep);color:var(--bg);padding:46px 0;text-align:center}footer a{color:var(--pop)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<header class="top"><div class="w"><a class="marca" href="index.html"><img src="assets/logo.webp" alt="" width="38" height="38"><b>Belén Alvarez</b></a>
+<nav aria-label="Secciones"><a href="#enlaces">Enlaces</a><a href="#pagina">Tu página</a><a href="#reserva">Reservas</a><a href="#panel">Panel</a><a href="#confirmar">Confirmar</a><a href="#ajustes">Ajustes</a><a href="#faq">Preguntas</a></nav></div></header>
+
+<section class="hero"><div class="w"><div class="etq">Manual de uso</div><h1 style="margin-top:20px">Tu página y tu panel, <em>paso a paso</em></h1>
+<p>Todo lo que tiene tu página, cómo reservan tus clientas y cómo manejas tus citas desde el panel.</p>
+<div class="acc"><a class="btn" href="personal.html">Entrar a mi panel</a><a class="btn l" href="index.html">Ver mi página</a></div></div></section>
+
+<section class="s" id="primero"><div class="w"><div class="etq">Para empezar</div><h2>Haz esto <em>primero</em></h2>
+<p class="lead">Son cuatro cosas, una sola vez. Con esto tu reserva queda lista para recibir clientas.</p>
+<div class="primero">
+<label><input type="checkbox"><span><b>Entra a tu panel</b> con tu correo y tu clave (más abajo está cómo).</span></label>
+<label><input type="checkbox"><span><b>Pon tu horario de atención</b> en Ajustes. Sin horario, tus clientas no ven espacios para reservar.</span></label>
+<label><input type="checkbox"><span><b>Revisa la duración y el precio</b> de cada tratamiento en Ajustes. Las duraciones iniciales son una referencia.</span></label>
+<label><input type="checkbox"><span><b>Comparte tu enlace</b> en tu Instagram y en tus estados de WhatsApp.</span></label></div></div></section>
+
+<section class="s p" id="enlaces"><div class="w"><div class="etq">Tus enlaces</div><h2>Tus tres <em>enlaces</em></h2>
+<p class="lead">Guárdalos en tu celular. Toca el enlace o escanea el código desde otro teléfono.</p>
+<div class="enl" style="margin-top:26px">
+<div class="card"><img src="manual-img/qr-pagina.png" alt="Código QR de tu página" width="112" height="112"><div><h3>Tu página</h3><p class="u"><a href="index.html">belenalvarezspa.github.io</a></p><p style="margin-top:6px">La que ven tus clientas: conocen tus tratamientos y reservan. Compártela por WhatsApp e Instagram.</p></div></div>
+<div class="card"><img src="manual-img/qr-mis-citas.png" alt="Código QR de Mis citas" width="112" height="112"><div><h3>Mis citas <em>(para tus clientas)</em></h3><p class="u"><a href="mis-citas.html">belenalvarezspa.github.io/mis-citas.html</a></p><p style="margin-top:6px">Tu clienta entra con su código y ve o cancela sus citas. Tú le envías el código por WhatsApp cuando confirmas su primera cita.</p></div></div>
+<div class="card"><img src="manual-img/qr-panel.png" alt="Código QR de tu panel" width="112" height="112"><div><h3>Tu panel <em>(solo para ti y tu equipo)</em></h3><p class="u"><a href="personal.html">belenalvarezspa.github.io/personal.html</a></p><p style="margin-top:6px">Aquí ves las citas, las confirmas, las mueves y cambias tu horario. Pide correo y clave: no lo compartas con clientas.</p></div></div></div>
+<div class="aviso"><p><b>Para entrar al panel:</b> correo <b>belenalvarez@spa.com</b> y la clave que te dio 33r. Si no la recuerdas, escríbenos y te la cambiamos. No la compartas ni la dejes anotada donde la vean tus clientas.</p></div></div></section>
+
+<section class="s" id="pagina"><div class="w"><div class="etq">Tu página principal</div><h2>Qué <em>tiene tu página</em></h2>
+<div class="shot" style="margin-top:24px"><img src="manual-img/landing-inicio.jpg" alt="Portada de la página" loading="lazy"></div><p class="cap">Así recibe tu página a cada clienta: tu frase, tu foto del centro y botones para reservar.</p>
+<div style="margin-top:28px;overflow-x:auto"><table><tr><th>Sección</th><th>Qué hace</th></tr>
+<tr><td>Barra y menú</td><td>Dirección, tu WhatsApp y el botón "Reservar mi cita". El menú lleva a cada parte y a "Mis citas".</td></tr>
+<tr><td>Portada</td><td>Tu frase principal, tus años de experiencia y dos botones: reservar y descubrir su tratamiento.</td></tr>
+<tr><td>Tratamientos</td><td>6 tarjetas: facial, corporal y post operatorio, HIFU, masajes, aplicaciones y depilación por zonas. Al tocar una, la reserva se abre con ese tratamiento.</td></tr>
+<tr><td>Tu tratamiento ideal</td><td>Tres preguntas cortas y la página le sugiere un tratamiento para reservar.</td></tr>
+<tr><td>Cómo reservas</td><td>Los 3 pasos: elegir, escoger día y hora, y confirmación por WhatsApp.</td></tr>
+<tr><td>Reserva tu cita</td><td>La reserva con horarios libres reales.</td></tr>
+<tr><td>Detrás del centro</td><td>Tu foto y una presentación corta.</td></tr>
+<tr><td>Nuestro espacio</td><td>Fotos de tu sala y tus cabinas.</td></tr>
+<tr><td>Visítanos en Quito</td><td>Dirección, botón de mapa, WhatsApp e Instagram.</td></tr></table></div>
+<div class="g2" style="margin-top:34px"><div><div class="shot"><img src="manual-img/landing-tratamientos.jpg" alt="Tarjetas de tratamientos" loading="lazy"></div><p class="cap">Tratamientos: cada tarjeta lleva a reservar.</p></div>
+<div><div class="shot"><img src="manual-img/landing-diagnostico.jpg" alt="Tu tratamiento ideal" loading="lazy"></div><p class="cap">Tu tratamiento ideal: tres preguntas y una sugerencia.</p></div></div></div></section>
+
+<section class="s p" id="reserva"><div class="w"><div class="etq">Tus clientas</div><h2>Cómo reserva <em>una clienta</em></h2>
+<div class="g2" style="margin-top:22px"><div class="shot"><img src="manual-img/reserva-pasos.jpg" alt="Reserva de una cita" loading="lazy"></div>
+<ol class="pasos"><li><span><b>Elige su tratamiento</b> entre los 41 que tienes cargados.</span></li><li><span><b>Elige el día.</b> Solo salen los días con espacio.</span></li><li><span><b>Elige la hora.</b> Solo salen las horas libres.</span></li><li><span><b>Deja su nombre y celular</b> y pulsa "Solicitar mi cita".</span></li><li><span>La cita llega a tu panel como <b>"Por confirmar"</b>. Tú la confirmas.</span></li></ol></div>
+<h3 style="margin-top:46px">«Mis citas»: <em>su espacio</em></h3>
+<div class="g2" style="margin-top:18px"><div class="shot"><img src="manual-img/mis-citas-lista.jpg" alt="Mis citas" loading="lazy"></div>
+<div><p>Cuando confirmas su cita, le envías por WhatsApp su <b>código</b> (empieza con BA-). Con el código y los <b>últimos 4 dígitos de su celular</b> entra a "Mis citas".</p>
+<ul class="v" style="margin-top:14px"><li>Ve sus citas por atender.</li><li>Puede cancelar hasta <b>6 horas antes</b>; después debe escribirte por WhatsApp.</li><li>Si se equivoca 5 veces, se bloquea unos minutos por seguridad.</li></ul><p class="cap">La captura es un ejemplo con datos ficticios.</p></div></div></div></section>
+
+<section class="s o" id="panel"><div class="w"><div class="etq">Tu panel</div><h2>Entrar y <em>moverte por el panel</em></h2>
+<div class="g2" style="margin-top:22px"><div class="shot"><img src="manual-img/panel-entrada.jpg" alt="Entrada del panel" loading="lazy"></div>
+<ol class="pasos"><li><span>Abre <b>belenalvarezspa.github.io/personal.html</b> (o toca "Entrar a mi panel" arriba).</span></li><li><span>Escribe tu correo y tu clave y pulsa <b>Entrar</b>.</span></li><li><span>Arriba verás las pestañas. Al terminar pulsa <b>Salir</b>, sobre todo si usas un computador compartido.</span></li></ol></div>
+<div class="card" style="margin-top:34px;overflow-x:auto"><table><tr><th>Pestaña</th><th>Para qué sirve</th></tr>
+<tr><td>Hoy</td><td>Las citas de hoy y el botón "Nueva cita".</td></tr>
+<tr><td>Por confirmar</td><td>Las citas que tus clientas pidieron y esperan tu respuesta. Sale un número rojo cuando hay nuevas.</td></tr>
+<tr><td>Agenda</td><td>La semana completa, día por día. Puedes pasar a la semana anterior o siguiente.</td></tr>
+<tr><td>Clientas</td><td>Lista con buscador por nombre o celular y botón para escribirles por WhatsApp.</td></tr>
+<tr><td>Resumen</td><td>Citas de hoy, ocupación, clientas nuevas, próximos 7 días y tratamientos más pedidos del mes.</td></tr>
+<tr><td>Ajustes</td><td>Cabinas, horario y tratamientos. Solo la cuenta de Administración.</td></tr></table></div>
+<div class="g2" style="margin-top:30px"><div><div class="shot"><img src="manual-img/panel-resumen.jpg" alt="Resumen" loading="lazy"></div><p class="cap">Resumen (datos de ejemplo).</p></div><div><div class="shot"><img src="manual-img/panel-agenda.jpg" alt="Agenda" loading="lazy"></div><p class="cap">Agenda de la semana (datos de ejemplo).</p></div></div></div></section>
+
+<section class="s" id="confirmar"><div class="w"><div class="etq">Cada día</div><h2>Confirmar una cita <em>y avisar a tu clienta</em></h2>
+<div class="g2" style="margin-top:22px"><ol class="pasos"><li><span>Entra a <b>Por confirmar</b>: verás nombre, tratamiento, día, hora y celular.</span></li><li><span>Pulsa <b>Confirmar</b>. La cita pasa a "Confirmada".</span></li><li><span>Se abre una ventana con el mensaje listo para tu clienta, con su <b>código</b> y el enlace a "Mis citas".</span></li><li><span>Pulsa <b>Abrir WhatsApp</b> y envíalo. Si no puedes en ese momento, pulsa <b>Después</b> y envíalo luego desde "Acciones".</span></li></ol>
+<div><div class="shot"><img src="manual-img/panel-pendientes.jpg" alt="Por confirmar" loading="lazy"></div><p class="cap">Por confirmar (datos de ejemplo).</p></div></div>
+<div class="g2" style="margin-top:26px"><div><div class="shot"><img src="manual-img/panel-confirmar.jpg" alt="Mensaje de confirmación" loading="lazy"></div><p class="cap">El mensaje de confirmación, listo para enviar.</p></div><div><div class="shot"><img src="manual-img/panel-acciones.jpg" alt="Acciones de la cita" loading="lazy"></div><p class="cap">"Más" o "Acciones" abre más opciones.</p></div></div>
+<div style="margin-top:28px;overflow-x:auto"><table><tr><th>Acción</th><th>Cuándo usarla</th></tr>
+<tr><td>Marcar atendida</td><td>Cuando la clienta ya recibió su tratamiento.</td></tr>
+<tr><td>Mover de día u hora</td><td>Si la clienta pide cambiar. Revisa antes que haya espacio.</td></tr>
+<tr><td>No vino</td><td>Si no se presentó.</td></tr>
+<tr><td>Cancelar cita</td><td>Si se cancela. El espacio vuelve a quedar libre.</td></tr>
+<tr><td>Nueva cita</td><td>Para citas que te piden por teléfono o en persona: quedan confirmadas.</td></tr></table></div></div></section>
+
+<section class="s p" id="ajustes"><div class="w"><div class="etq">Ajustes</div><h2>Tu horario, tus cabinas <em>y tus tratamientos</em></h2>
+<div class="g2" style="margin-top:22px"><div class="shot"><img src="manual-img/panel-ajustes.jpg" alt="Ajustes" loading="lazy"></div>
+<ol class="pasos"><li><span><b>Horario de atención.</b> Pon la hora de apertura y cierre de cada día. Deja vacío el día que no atiendes. <b>Sin horario, tus clientas no ven espacios.</b></span></li><li><span><b>Cabinas.</b> Cuántas clientas puedes atender a la vez. Hoy dice 2.</span></li><li><span><b>Tratamientos.</b> Revisa la duración y el precio de cada uno.</span></li></ol></div>
+<div class="card" style="margin-top:30px"><h3>Cómo editar un tratamiento</h3><ul class="v" style="margin-top:14px">
+<li>Entra a Ajustes, baja hasta <b>Tratamientos</b> y pulsa <b>Editar</b> en el que quieras.</li>
+<li><b>Duración:</b> las puse como referencia (entre 15 y 90 minutos). Cámbialas por las reales: de eso depende qué horas se ofrecen.</li>
+<li><b>Precio:</b> escribe el número (por ejemplo 25) y la página mostrará $25. También puedes escribir "Desde 40". Si lo dejas vacío, dice "A consultar".</li>
+<li><b>Descripción:</b> opcional, aparece en la reserva.</li>
+<li><b>Visible para reservar:</b> desmárcalo si dejas de ofrecerlo; no se borra.</li>
+<li>Con <b>Agregar tratamiento</b> sumas uno nuevo.</li></ul></div>
+<div class="aviso"><p><b>Importante:</b> cada vez que cambies el horario o la duración, las horas libres que ven tus clientas cambian al instante.</p></div></div></section>
+
+<section class="s" id="faq"><div class="w"><div class="etq">Antes de terminar</div><h2>Reglas y <em>preguntas frecuentes</em></h2>
+<div class="card" style="margin:22px 0 30px"><h3>Reglas de la reserva</h3><ul class="v" style="margin-top:14px"><li>Una clienta puede pedir cita desde <b>1 hora después</b> de ahora hasta <b>60 días</b> adelante.</li><li>Los horarios salen cada <b>30 minutos</b>.</li><li>Puede tener hasta <b>3 citas</b> por atender a la vez.</li><li>Se atienden tantas clientas a la vez como cabinas definas en Ajustes.</li><li>Las citas nuevas siempre quedan <b>por confirmar</b>: tú decides.</li></ul></div>
+<details><summary>¿Por qué mi clienta no ve horarios?</summary><p>Revisa Ajustes: que el día tenga horario y que el tratamiento esté visible para reservar.</p></details>
+<details><summary>¿Puedo cambiar las fotos o los textos de la página?</summary><p>Escríbenos y lo hacemos nosotros.</p></details>
+<details><summary>¿Cómo agrego a alguien de mi equipo al panel?</summary><p>Escríbenos con su correo. Hay dos tipos de cuenta: Administración (todo) y Recepción (agenda y clientas, sin Ajustes).</p></details>
+<details><summary>¿Una clienta olvidó su código?</summary><p>Búscala en la pestaña Clientas: su código aparece junto a su nombre.</p></details>
+<details><summary>¿Qué pasa con los datos de mis clientas?</summary><p>Son tuyos. Nadie más puede leerlos desde la página, y solo tu equipo, con clave, los ve en el panel.</p></details></div></section>
+
+<footer><div class="w"><h2 style="font-size:2.2rem">¿Necesitas <em>ayuda</em>?</h2><p style="margin-top:12px">Escríbenos por WhatsApp y te respondemos.</p><p style="margin-top:14px;font:400 1.6rem var(--serif)"><a href="https://wa.me/593998000495?text=Hola%2C%20necesito%20ayuda%20con%20mi%20p%C3%A1gina%20de%20Bel%C3%A9n%20Alvarez" target="_blank" rel="noopener">33r · 0998000495</a></p><p style="margin-top:26px;font-size:.9rem;opacity:.75">Belén Alvarez Centro Estético &amp; Spa · Preparado por 33r</p></div></footer>
+</body></html>

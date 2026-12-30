@@ -9,10 +9,10 @@ window.MENU = {
       "items": [
         {
           "id": "limpiezas",
-          "nombre": "Limpiezas faciales",
+          "nombre": "Limpieza facial + láser",
           "precio": 0,
           "lema": null,
-          "desc": "[MARCADOR: qué incluye y duración]"
+          "desc": null
         }
       ]
     },
@@ -24,24 +24,24 @@ window.MENU = {
       "items": [
         {
           "id": "medidas",
-          "nombre": "Reducción de medidas",
+          "nombre": "Paquete reductor de medidas y afines",
           "precio": 0,
           "lema": null,
-          "desc": "[MARCADOR: qué incluye y duración]"
+          "desc": null
         },
         {
           "id": "fibrosis",
-          "nombre": "Tratamiento de fibrosis",
+          "nombre": "Paquete fibrosis",
           "precio": 0,
           "lema": null,
-          "desc": "[MARCADOR: qué incluye y duración]"
+          "desc": null
         },
         {
           "id": "masajes",
-          "nombre": "Masajes",
+          "nombre": "Masaje relajante",
           "precio": 0,
           "lema": null,
-          "desc": "[MARCADOR: qué incluye y duración]"
+          "desc": null
         }
       ]
     },
@@ -53,10 +53,10 @@ window.MENU = {
       "items": [
         {
           "id": "depilacion",
-          "nombre": "Depilación definitiva",
+          "nombre": "Depilación por zonas",
           "precio": 0,
           "lema": null,
-          "desc": "[MARCADOR: qué incluye y duración]"
+          "desc": null
         }
       ]
     }

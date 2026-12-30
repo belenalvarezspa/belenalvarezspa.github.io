@@ -7,7 +7,7 @@ window.DEMO = {
   "waCliente": "593992561081",
   "waAgencia": "593983139928",
   "direccion": "James Colnet N40-64 y Alonso de Torres",
-  "horario": "[MARCADOR: horario]",
+  "horario": "Reserva en línea y consulta los horarios disponibles",
   "domicilio": false,
   "envio": null,
   "claveDemo": "belen_alvarez_demo_reservas",
@@ -17,6 +17,9 @@ window.DEMO = {
   "sectoresEjemplo": [],
   "modo": "reserva",
   "citas": {
-    "modo": "demo"
+    "modo": "supabase",
+    "url": "https://jukpaqtriemqvxormrgb.supabase.co",
+    "anonKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imp1a3BhcXRyaWVtcXZ4b3JtcmdiIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTAzODY1ODQsImV4cCI6MjEwNTk2MjU4NH0.4PPIVK2HvvgwrGEtNVn7CozqDCldvlFWnK2rpgrOmHE",
+    "schema": "belen_alvarez"
   }
 };

@@ -159,9 +159,9 @@
 .es-serv { background: var(--fx-paper); }
 .es-serv header { display: grid; gap: 22px 60px; grid-template-columns: minmax(0, 1fr) minmax(0, 36ch); align-items: end; margin-bottom: clamp(36px, 5vw, 70px); }
 .es-serv header p { font: 300 1.08rem/1.6 var(--fx-font-txt); }
-.es-grid { display: grid; gap: 22px; grid-template-columns: repeat(4, minmax(0, 1fr)); align-items: start; }
+.es-grid { display: grid; gap: 22px; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: start; }
 .es-card { position: relative; display: block; text-decoration: none; color: var(--fx-bg); border-radius: 30px; overflow: hidden; aspect-ratio: 3 / 4.3; isolation: isolate; cursor: pointer; }
-.es-card:nth-child(2n) { margin-top: 44px; }
+.es-card:nth-child(3n+2) { margin-top: 44px; }
 .es-card .es-ph { position: absolute; inset: 0; z-index: -2; transition: transform .8s var(--fx-ease); }
 .es-card::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(0, 40, 30, .05) 30%, rgba(0, 40, 30, .82) 100%); }
 .es-card .t { position: absolute; inset: auto 0 0; padding: 26px 24px 24px; }
@@ -306,22 +306,24 @@
 </div></section>
 
 <div class="es-marq" aria-hidden="true"><div class="pista">
-  <ul><li>Limpiezas faciales</li><li>Reducción de medidas</li><li>Tratamiento de fibrosis</li><li>Masajes</li><li>Depilación definitiva</li><li>Belén Alvarez · Quito</li></ul>
-  <ul><li>Limpiezas faciales</li><li>Reducción de medidas</li><li>Tratamiento de fibrosis</li><li>Masajes</li><li>Depilación definitiva</li><li>Belén Alvarez · Quito</li></ul>
+  <ul><li>Masajes</li><li>Tratamientos faciales</li><li>Post operatorios</li><li>Tratamientos corporales</li><li>HIFU</li><li>Aplicaciones</li><li>Depilación por zonas</li></ul>
+  <ul><li>Masajes</li><li>Tratamientos faciales</li><li>Post operatorios</li><li>Tratamientos corporales</li><li>HIFU</li><li>Aplicaciones</li><li>Depilación por zonas</li></ul>
 </div></div>
 
 <section class="es es-afirma"><div class="es-wrap">
   <p class="grande" data-reveal>Un centro especializado en tratamientos <em>faciales y corporales</em>, con más de 9 años cuidando la piel de nuestros clientes.</p>
-  <div class="es-cifras" data-stagger><div><b>9+</b><span>años cuidando la piel</span></div><div><b>2</b><span>ciudades: Loja y Quito</span></div><div><b>5</b><span>tratamientos para elegir</span></div></div>
+  <div class="es-cifras" data-stagger><div><b>9+</b><span>años cuidando la piel</span></div><div><b>2</b><span>ciudades: Loja y Quito</span></div><div><b>7</b><span>líneas de tratamiento</span></div></div>
 </div></section>
 
 <section class="es es-serv" id="tratamientos"><div class="es-wrap">
-  <header data-reveal><h2><em>Nuestros</em> tratamientos</h2><p>Cada tratamiento se define según lo que tu piel y tu cuerpo necesitan hoy. Elige uno y reserva tu hora.</p></header>
+  <header data-reveal><h2><em>Nuestros</em> tratamientos</h2><p>Cada tratamiento se define según lo que tu piel y tu cuerpo necesitan. Elige uno y reserva tu hora.</p></header>
   <div class="es-grid" data-stagger>
-    <a class="es-card" href="#reservar" data-serv="Limpiezas faciales"><img class="es-ph" src="assets/ia-rostro.jpg" alt="Gota de serum cayendo de un gotero sobre una hoja verde" width="896" height="1120" loading="lazy"><span class="n">01</span><div class="t"><div class="e">Rostro</div><h3>Limpiezas faciales</h3><p>Para cuidar tu piel según lo que necesita hoy.</p><span class="go">Reservar →</span></div></a>
-    <a class="es-card" href="#reservar" data-serv="Reducción de medidas"><img class="es-ph" src="assets/cabina-equipos.jpg" alt="Cabina con camillas y equipos de aparatología corporal" width="896" height="1120" loading="lazy"><span class="n">02</span><div class="t"><div class="e">Cuerpo</div><h3>Reducción de medidas y fibrosis</h3><p>Tratamientos corporales con aparatología.</p><span class="go">Reservar →</span></div></a>
-    <a class="es-card" href="#reservar" data-serv="Masajes"><img class="es-ph" src="assets/ia-masajes.jpg" alt="Piedras de masaje sobre una toalla junto a una vela" width="896" height="1120" loading="lazy"><span class="n">03</span><div class="t"><div class="e">Relax</div><h3>Masajes</h3><p>Un momento para soltar la tensión y descansar.</p><span class="go">Reservar →</span></div></a>
-    <a class="es-card" href="#reservar" data-serv="Depilación definitiva"><img class="es-ph" src="assets/ia-piel.jpg" alt="Tela de satén crema con un pétalo de orquídea" width="896" height="1120" loading="lazy"><span class="n">04</span><div class="t"><div class="e">Piel suave</div><h3>Depilación definitiva</h3><p>Sesiones por zona, con valoración previa.</p><span class="go">Reservar →</span></div></a>
+    <a class="es-card" href="#reservar" data-serv="Limpieza facial + láser"><img class="es-ph" src="assets/ia-rostro.jpg" alt="Gota de serum cayendo de un gotero sobre una hoja verde" width="896" height="1120" loading="lazy"><span class="n">01</span><div class="t"><div class="e">Rostro</div><h3>Tratamientos faciales</h3><p>Limpieza facial con láser, dermapen, radiofrecuencia y paquetes para acné, despigmentación, sensibilidad y rejuvenecimiento.</p><span class="go">Reservar →</span></div></a>
+    <a class="es-card" href="#reservar" data-serv="Paquete reductor de medidas y afines"><img class="es-ph" src="assets/cabina-equipos.jpg" alt="Cabina con camillas y equipos de aparatología corporal" width="896" height="1120" loading="lazy"><span class="n">02</span><div class="t"><div class="e">Cuerpo</div><h3>Corporales y post operatorios</h3><p>Reducción de medidas, fibrosis y paquetes post operatorios de senos, abdomen y cara.</p><span class="go">Reservar →</span></div></a>
+    <a class="es-card" href="#reservar" data-serv="HIFU frente"><img class="es-ph" src="assets/cabina-1.jpg" alt="Cabina de tratamiento con lámparas de papel" width="896" height="1120" loading="lazy"><span class="n">03</span><div class="t"><div class="e">HIFU</div><h3>HIFU</h3><p>Ojos, frente, papada y barbilla, y abdomen.</p><span class="go">Reservar →</span></div></a>
+    <a class="es-card" href="#reservar" data-serv="Masaje relajante"><img class="es-ph" src="assets/ia-masajes.jpg" alt="Piedras de masaje sobre una toalla junto a una vela" width="896" height="1120" loading="lazy"><span class="n">04</span><div class="t"><div class="e">Relax</div><h3>Masajes</h3><p>Descontracturante, terapéutico, deportivo, relajante y reflexología podal.</p><span class="go">Reservar →</span></div></a>
+    <a class="es-card" href="#reservar" data-serv="Aplicación de enzimas"><img class="es-ph" src="assets/ia-cuerpo.jpg" alt="Cuenco con aceite tibio, sales y eucalipto" width="896" height="1120" loading="lazy"><span class="n">05</span><div class="t"><div class="e">Aplicaciones</div><h3>Aplicaciones</h3><p>Hialuronidasa, productos drenantes, quemadores y tonificantes, y enzimas.</p><span class="go">Reservar →</span></div></a>
+    <a class="es-card" href="#reservar" data-serv="Depilación por zonas"><img class="es-ph" src="assets/ia-piel.jpg" alt="Tela de satén crema con un pétalo de orquídea" width="896" height="1120" loading="lazy"><span class="n">06</span><div class="t"><div class="e">Piel suave</div><h3>Depilación por zonas</h3><p>Piernas, espalda, abdomen, brazos, pecho, cara, hombro, bikini, pies, cuello y axilas.</p><span class="go">Reservar →</span></div></a>
     
   </div>
 </div></section>
@@ -387,7 +389,7 @@
 
 <script src="config.js"></script>
 <script src="menu.js"></script>
-<script>window.CITASDATA = {"mock": {"config": {"prefijo": "BA", "capacidad": 2, "paso_min": 30, "anticipacion_min": 60, "max_dias": 60, "max_citas_activas": 3, "sellos_meta": 5}, "horario": [{"dia": 1, "abre": "09:00", "cierra": "18:00"}, {"dia": 2, "abre": "09:00", "cierra": "18:00"}, {"dia": 3, "abre": "09:00", "cierra": "18:00"}, {"dia": 4, "abre": "09:00", "cierra": "18:00"}, {"dia": 5, "abre": "09:00", "cierra": "18:00"}, {"dia": 6, "abre": "09:00", "cierra": "14:00"}], "servicios": [{"nombre": "Limpieza facial", "categoria": "Rostro", "descripcion": "Limpieza profunda según tu tipo de piel.", "duracion_min": 60, "precio": null}, {"nombre": "Reducción de medidas", "categoria": "Cuerpo", "descripcion": "Tratamiento corporal por sesiones.", "duracion_min": 60, "precio": null}, {"nombre": "Tratamiento de fibrosis", "categoria": "Cuerpo", "descripcion": "Trabajo sobre la piel con fibrosis.", "duracion_min": 60, "precio": null}, {"nombre": "Masaje relajante", "categoria": "Cuerpo", "descripcion": "Para soltar tensión y descansar.", "duracion_min": 60, "precio": null}, {"nombre": "Depilación definitiva (sesión)", "categoria": "Piel suave", "descripcion": "Sesión por zona.", "duracion_min": 30, "precio": null}], "ejemplo": {"codigo": "BA-7K3Q9V", "ultimos4": "4567"}}, "textos": {"wa_cita": "Hola Belén, soy {nombre}. Acabo de pedir una cita desde la web: {servicio}, {dia} a las {hora}.", "wa_confirmar": "Hola {nombre} 🌿 Tu cita de {servicio} está confirmada para el {dia} a las {hora}. Tu código para ver o cancelar tus citas es {codigo}: {url}"}, "produccion": true};</script>
+<script>window.CITASDATA = {"mock": {}, "textos": {"wa_cita": "Hola Belén, soy {nombre}. Acabo de pedir una cita desde la web: {servicio}, {dia} a las {hora}.", "wa_confirmar": "Hola {nombre} 🌿 Tu cita de {servicio} está confirmada para el {dia} a las {hora}. Tu código para ver o cancelar tus citas es {codigo}: {url}"}, "produccion": true};</script>
 <script src="modulos/citas/citas-mock.js"></script>
 <script src="modulos/citas/citas-api.js"></script>
 <script src="modulos/citas/citas-ui.js"></script>
